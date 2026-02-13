@@ -1,0 +1,459 @@
+<?xml version="1.0" ?>
+<expenses>
+  <expense_type name="Recurrent Expenditure">
+    <spending_unit name="Special Spending Units">
+      <item>
+        <unit_name>His Excellency the President</unit_name>
+        <estimate>2546.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Prime Minister</unit_name>
+        <estimate>1099.00</estimate>
+      </item>
+      <item>
+        <unit_name>Judges of the Superior Courts</unit_name>
+        <estimate>547.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Cabinet of Ministers</unit_name>
+        <estimate>205.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Public Service Commission</unit_name>
+        <estimate>330.00</estimate>
+      </item>
+      <item>
+        <unit_name>Judicial Service Commission</unit_name>
+        <estimate>161.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Police Commission</unit_name>
+        <estimate>233.00</estimate>
+      </item>
+      <item>
+        <unit_name>Administrative Appeals Tribunal</unit_name>
+        <estimate>49.00</estimate>
+      </item>
+      <item>
+        <unit_name>Commission to Investigate Allegations of Bribery or Corruption</unit_name>
+        <estimate>963.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Finance Commission</unit_name>
+        <estimate>132.00</estimate>
+      </item>
+      <item>
+        <unit_name>Human Rights Commission of Sri Lanka</unit_name>
+        <estimate>359.00</estimate>
+      </item>
+      <item>
+        <unit_name>Parliament</unit_name>
+        <estimate>4210.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Leader of the House of Parliament</unit_name>
+        <estimate>74.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Chief Government Whip of Parliament</unit_name>
+        <estimate>86.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Leader of the Opposition of Parliament</unit_name>
+        <estimate>321.00</estimate>
+      </item>
+      <item>
+        <unit_name>Election Commission</unit_name>
+        <estimate>21278.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Audit Office</unit_name>
+        <estimate>3291.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Parliamentary Commissioner for Administration</unit_name>
+        <estimate>44.00</estimate>
+      </item>
+      <item>
+        <unit_name>Audit Service Commission</unit_name>
+        <estimate>77.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Procurement Commission</unit_name>
+        <estimate>87.00</estimate>
+      </item>
+      <item>
+        <unit_name>Delimitation Commission</unit_name>
+        <estimate>19.00</estimate>
+      </item>
+    </spending_unit>
+    <spending_unit name="Ministry">
+      <item>
+        <unit_name>Ministry of Buddhasasana, Religious and Cultural Affairs</unit_name>
+        <estimate>8600.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+        <estimate>3416314.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Defence</unit_name>
+        <estimate>382000.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Justice and National Integration</unit_name>
+        <estimate>38061.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Health and Mass Media</unit_name>
+        <estimate>413250.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Foreign Affairs, Foreign Employment and Tourism</unit_name>
+        <estimate>19407.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Trade, Commerce, Food Security and Co-operative Development</unit_name>
+        <estimate>2167.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Transport, Highways, Ports and Civil Aviation</unit_name>
+        <estimate>52410.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Agriculture, Livestock, Land and Irrigation</unit_name>
+        <estimate>83894.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Energy</unit_name>
+        <estimate>1061.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Urban Development, Construction and Housing</unit_name>
+        <estimate>3282.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Rural Development, Social Security and Community Empowerment</unit_name>
+        <estimate>24990.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Education, Higher Education and Vocational Education</unit_name>
+        <estimate>207200.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Public Administration, Provincial Councils and Local Government</unit_name>
+        <estimate>550000.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Plantation and Community Infrastructure</unit_name>
+        <estimate>5450.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Industry and Entrepreneurship Development</unit_name>
+        <estimate>4805.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Fisheries Aquatic and Ocean Resources</unit_name>
+        <estimate>6213.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Environment</unit_name>
+        <estimate>12534.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Women and Child Affairs</unit_name>
+        <estimate>15234.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Digital Economy</unit_name>
+        <estimate>6752.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Public Security and Parliamentary Affairs</unit_name>
+        <estimate>159000.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Labour</unit_name>
+        <estimate>4370.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Youth Affairs and Sports</unit_name>
+        <estimate>7100.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Science and Technology</unit_name>
+        <estimate>2800.00</estimate>
+      </item>
+    </spending_unit>
+    <spending_unit name="Provincial Councils">
+      <item>
+        <unit_name>Western Provincial Council</unit_name>
+        <estimate>75234.00</estimate>
+      </item>
+      <item>
+        <unit_name>Central Provincial Council</unit_name>
+        <estimate>60497.00</estimate>
+      </item>
+      <item>
+        <unit_name>Southern Provincial Council</unit_name>
+        <estimate>57517.00</estimate>
+      </item>
+      <item>
+        <unit_name>Northern Provincial Council</unit_name>
+        <estimate>40928.00</estimate>
+      </item>
+      <item>
+        <unit_name>North Western Provincial Council</unit_name>
+        <estimate>53883.00</estimate>
+      </item>
+      <item>
+        <unit_name>North Central Provincial Council</unit_name>
+        <estimate>34489.00</estimate>
+      </item>
+      <item>
+        <unit_name>Uva Provincial Council</unit_name>
+        <estimate>38842.00</estimate>
+      </item>
+      <item>
+        <unit_name>Sabaragamuwa Provincial Council</unit_name>
+        <estimate>48007.00</estimate>
+      </item>
+      <item>
+        <unit_name>Eastern Provincial Council</unit_name>
+        <estimate>47603.00</estimate>
+      </item>
+    </spending_unit>
+  </expense_type>
+  <expense_type name="Capital Expenditure">
+    <spending_unit name="Special Spending Units">
+      <item>
+        <unit_name>His Excellency the President</unit_name>
+        <estimate>6454.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Prime Minister</unit_name>
+        <estimate>71.00</estimate>
+      </item>
+      <item>
+        <unit_name>Judges of the Superior Courts</unit_name>
+        <estimate>31.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Cabinet of Ministers</unit_name>
+        <estimate>26.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Public Service Commission</unit_name>
+        <estimate>16.00</estimate>
+      </item>
+      <item>
+        <unit_name>Judicial Service Commission</unit_name>
+        <estimate>4.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Police Commission</unit_name>
+        <estimate>13.00</estimate>
+      </item>
+      <item>
+        <unit_name>Administrative Appeals Tribunal</unit_name>
+        <estimate>1.00</estimate>
+      </item>
+      <item>
+        <unit_name>Commission to Investigate Allegations of Bribery or Corruption</unit_name>
+        <estimate>412.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Finance Commission</unit_name>
+        <estimate>1.00</estimate>
+      </item>
+      <item>
+        <unit_name>Human Rights Commission of Sri Lanka</unit_name>
+        <estimate>91.00</estimate>
+      </item>
+      <item>
+        <unit_name>Parliament</unit_name>
+        <estimate>940.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Leader of the House of Parliament</unit_name>
+        <estimate>5.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Chief Government Whip of Parliament</unit_name>
+        <estimate>2.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Leader of the Opposition of Parliament</unit_name>
+        <estimate>10.00</estimate>
+      </item>
+      <item>
+        <unit_name>Election Commission</unit_name>
+        <estimate>209.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Audit Office</unit_name>
+        <estimate>1062.00</estimate>
+      </item>
+      <item>
+        <unit_name>Office of the Parliamentary Commissioner for Administration</unit_name>
+        <estimate>2.50</estimate>
+      </item>
+      <item>
+        <unit_name>Audit Service Commission</unit_name>
+        <estimate>3.00</estimate>
+      </item>
+      <item>
+        <unit_name>National Procurement Commission</unit_name>
+        <estimate>135.00</estimate>
+      </item>
+      <item>
+        <unit_name>Delimitation Commission</unit_name>
+        <estimate>0.30</estimate>
+      </item>
+    </spending_unit>
+    <spending_unit name="Ministry">
+      <item>
+        <unit_name>Ministry of Buddhasasana, Religious and Cultural Affairs</unit_name>
+        <estimate>5425.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+        <estimate>184253.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Defence</unit_name>
+        <estimate>60000.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Justice and National Integration</unit_name>
+        <estimate>16146.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Health and Mass Media</unit_name>
+        <estimate>95500.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Foreign Affairs, Foreign Employment and Tourism</unit_name>
+        <estimate>2056.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Trade, Commerce, Food Security and Co-operative Development</unit_name>
+        <estimate>497.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Transport, Highways, Ports and Civil Aviation</unit_name>
+        <estimate>435100.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Agriculture, Livestock, Land and Irrigation</unit_name>
+        <estimate>133078.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Energy</unit_name>
+        <estimate>20081.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Urban Development, Construction and Housing</unit_name>
+        <estimate>101250.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Rural Development, Social Security and Community Empowerment</unit_name>
+        <estimate>6160.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Education, Higher Education and Vocational Education</unit_name>
+        <estimate>65700.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Public Administration, Provincial Councils and Local Government</unit_name>
+        <estimate>33500.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Plantation and Community Infrastructure</unit_name>
+        <estimate>12038.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Industry and Entrepreneurship Development</unit_name>
+        <estimate>9138.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Fisheries Aquatic and Ocean Resources</unit_name>
+        <estimate>5427.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Environment</unit_name>
+        <estimate>3506.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Women and Child Affairs</unit_name>
+        <estimate>842.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Digital Economy</unit_name>
+        <estimate>9871.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Public Security and Parliamentary Affairs</unit_name>
+        <estimate>16945.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Labour</unit_name>
+        <estimate>1700.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Youth Affairs and Sports</unit_name>
+        <estimate>5500.00</estimate>
+      </item>
+      <item>
+        <unit_name>Ministry of Science and Technology</unit_name>
+        <estimate>2950.00</estimate>
+      </item>
+    </spending_unit>
+    <spending_unit name="Provincial Councils">
+      <item>
+        <unit_name>Western Provincial Council</unit_name>
+        <estimate>7829.00</estimate>
+      </item>
+      <item>
+        <unit_name>Central Provincial Council</unit_name>
+        <estimate>9440.00</estimate>
+      </item>
+      <item>
+        <unit_name>Southern Provincial Council</unit_name>
+        <estimate>8468.00</estimate>
+      </item>
+      <item>
+        <unit_name>Northern Provincial Council</unit_name>
+        <estimate>9155.00</estimate>
+      </item>
+      <item>
+        <unit_name>North Western Provincial Council</unit_name>
+        <estimate>8313.00</estimate>
+      </item>
+      <item>
+        <unit_name>North Central Provincial Council</unit_name>
+        <estimate>8960.00</estimate>
+      </item>
+      <item>
+        <unit_name>Uva Provincial Council</unit_name>
+        <estimate>8881.00</estimate>
+      </item>
+      <item>
+        <unit_name>Sabaragamuwa Provincial Council</unit_name>
+        <estimate>9137.00</estimate>
+      </item>
+      <item>
+        <unit_name>Eastern Provincial Council</unit_name>
+        <estimate>8667.00</estimate>
+      </item>
+    </spending_unit>
+  </expense_type>
+  <expense_type name="Public Debt Amortization">
+    <spending_unit name="Ministry">
+      <item>
+        <unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+        <estimate>1600000.00</estimate>
+      </item>
+    </spending_unit>
+  </expense_type>
+</expenses>

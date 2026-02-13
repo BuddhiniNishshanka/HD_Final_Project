@@ -1,0 +1,794 @@
+<?xml version="1.0" ?>
+<fiscalign>
+	<metadata>
+		<date_created></date_created>
+		<last_edited></last_edited>
+	</metadata>
+	<template name="2025 Budget Estimate" type="o-abe1">
+		<setup>
+			<unit_view>trillions</unit_view>
+			<currency>LKR</currency>
+			<limit isSet="false"></limit>
+			<constraints>false</constraints>
+			<exceeding_revenue>false</exceeding_revenue>
+		</setup>
+		<expense>
+		  <expense_type name="Recurrent Expenditure">
+			<spending_unit name="Special Spending Units">
+			  <item>
+				<unit_name>His Excellency the President</unit_name>
+				<estimate>2546.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Prime Minister</unit_name>
+				<estimate>1099.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Judges of the Superior Courts</unit_name>
+				<estimate>547.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Cabinet of Ministers</unit_name>
+				<estimate>205.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Public Service Commission</unit_name>
+				<estimate>330.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Judicial Service Commission</unit_name>
+				<estimate>161.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Police Commission</unit_name>
+				<estimate>233.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Administrative Appeals Tribunal</unit_name>
+				<estimate>49.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Commission to Investigate Allegations of Bribery or Corruption</unit_name>
+				<estimate>963.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Finance Commission</unit_name>
+				<estimate>132.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Human Rights Commission of Sri Lanka</unit_name>
+				<estimate>359.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Parliament</unit_name>
+				<estimate>4210.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Leader of the House of Parliament</unit_name>
+				<estimate>74.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Chief Government Whip of Parliament</unit_name>
+				<estimate>86.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Leader of the Opposition of Parliament</unit_name>
+				<estimate>321.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Election Commission</unit_name>
+				<estimate>21278.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Audit Office</unit_name>
+				<estimate>3291.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Parliamentary Commissioner for Administration</unit_name>
+				<estimate>44.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Audit Service Commission</unit_name>
+				<estimate>77.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Procurement Commission</unit_name>
+				<estimate>87.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Delimitation Commission</unit_name>
+				<estimate>19.00</estimate>
+			  </item>
+			</spending_unit>
+			<spending_unit name="Ministry">
+			  <item>
+				<unit_name>Ministry of Buddhasasana, Religious and Cultural Affairs</unit_name>
+				<estimate>8600.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+				<estimate>3416314.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Defence</unit_name>
+				<estimate>382000.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Justice and National Integration</unit_name>
+				<estimate>38061.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Health and Mass Media</unit_name>
+				<estimate>413250.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Foreign Affairs, Foreign Employment and Tourism</unit_name>
+				<estimate>19407.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Trade, Commerce, Food Security and Co-operative Development</unit_name>
+				<estimate>2167.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Transport, Highways, Ports and Civil Aviation</unit_name>
+				<estimate>52410.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Agriculture, Livestock, Land and Irrigation</unit_name>
+				<estimate>83894.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Energy</unit_name>
+				<estimate>1061.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Urban Development, Construction and Housing</unit_name>
+				<estimate>3282.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Rural Development, Social Security and Community Empowerment</unit_name>
+				<estimate>24990.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Education, Higher Education and Vocational Education</unit_name>
+				<estimate>207200.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Public Administration, Provincial Councils and Local Government</unit_name>
+				<estimate>550000.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Plantation and Community Infrastructure</unit_name>
+				<estimate>5450.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Industry and Entrepreneurship Development</unit_name>
+				<estimate>4805.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Fisheries Aquatic and Ocean Resources</unit_name>
+				<estimate>6213.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Environment</unit_name>
+				<estimate>12534.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Women and Child Affairs</unit_name>
+				<estimate>15234.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Digital Economy</unit_name>
+				<estimate>6752.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Public Security and Parliamentary Affairs</unit_name>
+				<estimate>159000.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Labour</unit_name>
+				<estimate>4370.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Youth Affairs and Sports</unit_name>
+				<estimate>7100.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Science and Technology</unit_name>
+				<estimate>2800.00</estimate>
+			  </item>
+			</spending_unit>
+			<spending_unit name="Provincial Councils">
+			  <item>
+				<unit_name>Western Provincial Council</unit_name>
+				<estimate>75234.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Central Provincial Council</unit_name>
+				<estimate>60497.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Southern Provincial Council</unit_name>
+				<estimate>57517.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Northern Provincial Council</unit_name>
+				<estimate>40928.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>North Western Provincial Council</unit_name>
+				<estimate>53883.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>North Central Provincial Council</unit_name>
+				<estimate>34489.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Uva Provincial Council</unit_name>
+				<estimate>38842.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Sabaragamuwa Provincial Council</unit_name>
+				<estimate>48007.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Eastern Provincial Council</unit_name>
+				<estimate>47603.00</estimate>
+			  </item>
+			</spending_unit>
+		  </expense_type>
+		  <expense_type name="Capital Expenditure">
+			<spending_unit name="Special Spending Units">
+			  <item>
+				<unit_name>His Excellency the President</unit_name>
+				<estimate>6454.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Prime Minister</unit_name>
+				<estimate>71.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Judges of the Superior Courts</unit_name>
+				<estimate>31.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Cabinet of Ministers</unit_name>
+				<estimate>26.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Public Service Commission</unit_name>
+				<estimate>16.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Judicial Service Commission</unit_name>
+				<estimate>4.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Police Commission</unit_name>
+				<estimate>13.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Administrative Appeals Tribunal</unit_name>
+				<estimate>1.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Commission to Investigate Allegations of Bribery or Corruption</unit_name>
+				<estimate>412.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Finance Commission</unit_name>
+				<estimate>1.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Human Rights Commission of Sri Lanka</unit_name>
+				<estimate>91.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Parliament</unit_name>
+				<estimate>940.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Leader of the House of Parliament</unit_name>
+				<estimate>5.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Chief Government Whip of Parliament</unit_name>
+				<estimate>2.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Leader of the Opposition of Parliament</unit_name>
+				<estimate>10.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Election Commission</unit_name>
+				<estimate>209.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Audit Office</unit_name>
+				<estimate>1062.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Office of the Parliamentary Commissioner for Administration</unit_name>
+				<estimate>2.50</estimate>
+			  </item>
+			  <item>
+				<unit_name>Audit Service Commission</unit_name>
+				<estimate>3.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>National Procurement Commission</unit_name>
+				<estimate>135.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Delimitation Commission</unit_name>
+				<estimate>0.30</estimate>
+			  </item>
+			</spending_unit>
+			<spending_unit name="Ministry">
+			  <item>
+				<unit_name>Ministry of Buddhasasana, Religious and Cultural Affairs</unit_name>
+				<estimate>5425.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+				<estimate>184253.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Defence</unit_name>
+				<estimate>60000.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Justice and National Integration</unit_name>
+				<estimate>16146.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Health and Mass Media</unit_name>
+				<estimate>95500.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Foreign Affairs, Foreign Employment and Tourism</unit_name>
+				<estimate>2056.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Trade, Commerce, Food Security and Co-operative Development</unit_name>
+				<estimate>497.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Transport, Highways, Ports and Civil Aviation</unit_name>
+				<estimate>435100.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Agriculture, Livestock, Land and Irrigation</unit_name>
+				<estimate>133078.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Energy</unit_name>
+				<estimate>20081.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Urban Development, Construction and Housing</unit_name>
+				<estimate>101250.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Rural Development, Social Security and Community Empowerment</unit_name>
+				<estimate>6160.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Education, Higher Education and Vocational Education</unit_name>
+				<estimate>65700.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Public Administration, Provincial Councils and Local Government</unit_name>
+				<estimate>33500.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Plantation and Community Infrastructure</unit_name>
+				<estimate>12038.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Industry and Entrepreneurship Development</unit_name>
+				<estimate>9138.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Fisheries Aquatic and Ocean Resources</unit_name>
+				<estimate>5427.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Environment</unit_name>
+				<estimate>3506.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Women and Child Affairs</unit_name>
+				<estimate>842.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Digital Economy</unit_name>
+				<estimate>9871.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Public Security and Parliamentary Affairs</unit_name>
+				<estimate>16945.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Labour</unit_name>
+				<estimate>1700.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Youth Affairs and Sports</unit_name>
+				<estimate>5500.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Ministry of Science and Technology</unit_name>
+				<estimate>2950.00</estimate>
+			  </item>
+			</spending_unit>
+			<spending_unit name="Provincial Councils">
+			  <item>
+				<unit_name>Western Provincial Council</unit_name>
+				<estimate>7829.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Central Provincial Council</unit_name>
+				<estimate>9440.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Southern Provincial Council</unit_name>
+				<estimate>8468.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Northern Provincial Council</unit_name>
+				<estimate>9155.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>North Western Provincial Council</unit_name>
+				<estimate>8313.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>North Central Provincial Council</unit_name>
+				<estimate>8960.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Uva Provincial Council</unit_name>
+				<estimate>8881.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Sabaragamuwa Provincial Council</unit_name>
+				<estimate>9137.00</estimate>
+			  </item>
+			  <item>
+				<unit_name>Eastern Provincial Council</unit_name>
+				<estimate>8667.00</estimate>
+			  </item>
+			</spending_unit>
+		  </expense_type>
+		  <expense_type name="Public Debt Amortization">
+			<spending_unit name="Ministry">
+			  <item>
+				<unit_name>Ministry of Finance, Planning and Economic Development</unit_name>
+				<estimate>1600000.00</estimate>
+			  </item>
+			</spending_unit>
+		  </expense_type>
+		</expense>
+
+		<revenue>
+	  <revenue_type name="Tax Revenue">
+		<earning_unit name="Taxes on International Trade">
+		  <item>
+			<revenue_code>10.01.01.00</revenue_code>
+			<unit_name>Import Duties</unit_name>
+			<estimate>240000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.01.02.00</revenue_code>
+			<unit_name>Export Duties</unit_name>
+			<estimate>32.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.01.03.00</revenue_code>
+			<unit_name>Import &amp; Export Licenses Fees</unit_name>
+			<estimate>3800.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.01.04.00</revenue_code>
+			<unit_name>Ports &amp; Airports Development Levy</unit_name>
+			<estimate>185000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.01.05.00</revenue_code>
+			<unit_name>Cess Levy</unit_name>
+			<estimate>100000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.01.08.00</revenue_code>
+			<unit_name>Special Commodity Levy</unit_name>
+			<estimate>126000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Taxes on Domestic Goods And Services">
+		  <item>
+			<revenue_code>10.02.01.00</revenue_code>
+			<unit_name>Value Added Tax</unit_name>
+			<estimate>1615000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.04.00</revenue_code>
+			<unit_name>Excise (Ordinance ) Duty</unit_name>
+			<estimate>240000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.05.00</revenue_code>
+			<unit_name>Excise (Special Provisions ) Duty</unit_name>
+			<estimate>599000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.06.00</revenue_code>
+			<unit_name>Tobacco Tax</unit_name>
+			<estimate>2000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.11.00</revenue_code>
+			<unit_name>Telecommunications Levy</unit_name>
+			<estimate>18000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.13.00</revenue_code>
+			<unit_name>Teledrama, Film and Commercials Levy</unit_name>
+			<estimate>130.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.14.00</revenue_code>
+			<unit_name>Cellular Tower Levy</unit_name>
+			<estimate>1782.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.15.00</revenue_code>
+			<unit_name>SMS Advertising Levy</unit_name>
+			<estimate>668.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.02.16.00</revenue_code>
+			<unit_name>Social Security Contribution Levy</unit_name>
+			<estimate>264000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="License Taxes &amp; Other">
+		  <item>
+			<revenue_code>10.03.01.00</revenue_code>
+			<unit_name>Luxury Motor Vehicle Tax</unit_name>
+			<estimate>10000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.03.03.00</revenue_code>
+			<unit_name>Betting &amp; Gaming Levy</unit_name>
+			<estimate>10000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.03.04.00</revenue_code>
+			<unit_name>Share Transaction Levy</unit_name>
+			<estimate>3200.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.03.07.00</revenue_code>
+			<unit_name>Other Licenses</unit_name>
+			<estimate>4364.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.03.08.00</revenue_code>
+			<unit_name>Fees under the Certificate to be granted yearly to Notary Registrar of the High Court</unit_name>
+			<estimate>5.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.03.10.00</revenue_code>
+			<unit_name>Migrating Tax</unit_name>
+			<estimate>20.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Taxes on Income &amp; Profits">
+		  <item>
+			<revenue_code>10.04.01.00</revenue_code>
+			<unit_name>Corporate Tax</unit_name>
+			<estimate>686000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.04.02.00</revenue_code>
+			<unit_name>Non-Corporate Tax</unit_name>
+			<estimate>249000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.04.03.00</revenue_code>
+			<unit_name>Withholding Tax</unit_name>
+			<estimate>230000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>10.04.05.00</revenue_code>
+			<unit_name>Capital Gain Tax</unit_name>
+			<estimate>2000.00</estimate>
+		  </item>
+		</earning_unit>
+	  </revenue_type>
+	  <revenue_type name="Non Tax Revenue">
+		<earning_unit name="Revenue From Departmental Enterprises">
+		  <item>
+			<revenue_code>20.01.01.00</revenue_code>
+			<unit_name>Railways</unit_name>
+			<estimate>19000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.01.02.00</revenue_code>
+			<unit_name>Postal</unit_name>
+			<estimate>15000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.01.03.00</revenue_code>
+			<unit_name>Stores Advance Account (Explosive Items)</unit_name>
+			<estimate>160.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.01.04.00</revenue_code>
+			<unit_name>Prisons Industrial and Agricultural Advance Account</unit_name>
+			<estimate>190.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Return on Government Assets">
+		  <item>
+			<revenue_code>20.02.01.00</revenue_code>
+			<unit_name>Rent</unit_name>
+			<estimate>6932.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.02.02.00</revenue_code>
+			<unit_name>Interest</unit_name>
+			<estimate>24580.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.02.03.00</revenue_code>
+			<unit_name>Profits</unit_name>
+			<estimate>65610.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.02.04.00</revenue_code>
+			<unit_name>Dividends</unit_name>
+			<estimate>6573.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Sale Proceeds and Charges">
+		  <item>
+			<revenue_code>20.03.01.00</revenue_code>
+			<unit_name>Departmental Sales</unit_name>
+			<estimate>135.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.02.00</revenue_code>
+			<unit_name>Administrative Fees and Charges</unit_name>
+			<estimate>126370.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.03.00</revenue_code>
+			<unit_name>Fines and Forfeits</unit_name>
+			<estimate>11500.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.05.00</revenue_code>
+			<unit_name>Treasury Bonds Premium</unit_name>
+			<estimate>14000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.06.00</revenue_code>
+			<unit_name>Revenue from the United Nations Peace Keeping Operations</unit_name>
+			<estimate>3500.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.07.00</revenue_code>
+			<unit_name>Government Paddy Purchasing Programme</unit_name>
+			<estimate>110.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.08.00</revenue_code>
+			<unit_name>Revenue from Sales of Hydropower</unit_name>
+			<estimate>4350.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.03.99.00</revenue_code>
+			<unit_name>Other Receipts</unit_name>
+			<estimate>30000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Social Security Contributions">
+		  <item>
+			<revenue_code>20.04.01.00</revenue_code>
+			<unit_name>Central Government</unit_name>
+			<estimate>43000.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.04.02.00</revenue_code>
+			<unit_name>Provincial Councils</unit_name>
+			<estimate>27000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Current Transfers">
+		  <item>
+			<revenue_code>20.05.99.00</revenue_code>
+			<unit_name>National Lotteries Board and Other transfers</unit_name>
+			<estimate>6000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Capital Revenue">
+		  <item>
+			<revenue_code>20.06.02.00</revenue_code>
+			<unit_name>Sale of Capital Assets</unit_name>
+			<estimate>400.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>20.06.04.00</revenue_code>
+			<unit_name>Recovery of Loans</unit_name>
+			<estimate>18000.00</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Grants">
+		  <item>
+			<revenue_code>30.01.01.00</revenue_code>
+			<unit_name>Foreign</unit_name>
+			<estimate>29500.00</estimate>
+		  </item>
+		  <item>
+			<revenue_code>30.01.02.00</revenue_code>
+			<unit_name>Domestic</unit_name>
+			<estimate>500.00</estimate>
+		  </item>
+		</earning_unit>
+	  </revenue_type>
+	  <revenue_type name="Provincial Council Revenue">
+		<earning_unit name="Transfers by the Government">
+		  <item>
+			<revenue_code>40.01.02.00</revenue_code>
+			<unit_name>Stamp Duty</unit_name>
+			<estimate>15000</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.01.03.00</revenue_code>
+			<unit_name>Motor Vehicle Registration Fees</unit_name>
+			<estimate>1400</estimate>
+		  </item>
+		</earning_unit>
+		<earning_unit name="Devolved Revenue">
+		  <item>
+			<revenue_code>40.02.01.00</revenue_code>
+			<unit_name>Liqour Licence Fees</unit_name>
+			<estimate>2389</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.02.00</revenue_code>
+			<unit_name>Motor Vehicle Licence Fees</unit_name>
+			<estimate>14210</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.04.00</revenue_code>
+			<unit_name>Stamp Duty</unit_name>
+			<estimate>35035</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.05.00</revenue_code>
+			<unit_name>Court Fines</unit_name>
+			<estimate>5485</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.06.00</revenue_code>
+			<unit_name>Rent</unit_name>
+			<estimate>1334</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.07.00</revenue_code>
+			<unit_name>Interest</unit_name>
+			<estimate>4253</estimate>
+		  </item>
+		  <item>
+			<revenue_code>40.02.08.00</revenue_code>
+			<unit_name>Other</unit_name>
+			<estimate>4452</estimate>
+		  </item>
+		</earning_unit>
+	  </revenue_type>
+	</revenue>
+	</template>
+</fiscalign>
